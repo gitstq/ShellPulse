@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shellpulse"
+version = "1.0.0"
+description = "Lightweight Terminal Command History Intelligent Analysis Engine"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "gitstq", email = "gitstq@users.noreply.github.com"},
+]
+keywords = ["shell", "history", "analysis", "cli", "terminal", "bash", "zsh", "fish"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: System :: Shells",
+    "Topic :: Utilities",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+shellpulse = "shellpulse.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/gitstq/ShellPulse"
+Repository = "https://github.com/gitstq/ShellPulse"
+Issues = "https://github.com/gitstq/ShellPulse/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+shellpulse = ["**/*.py"]
